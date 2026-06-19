@@ -8,7 +8,7 @@
     --line: #a7e8d4;
     --text: #0d2b24;
     --muted: #5b7a72;
-    --blue: #14b8a6;      /* nama var lama tetep dipertahanin biar ga rusak yg lain */
+    --blue: #14b8a6;      
     --purple: #0d9488;
     --green: #22c55e;
     --yellow: #f6b93b;
@@ -32,7 +32,7 @@ body {
     color: var(--text);
     min-height: 100vh;
 
-    /* background pola titik2 + gradient, biar ga keliatan polos kosong */
+
     background-color: #f3fdf8;
     background-image:
         radial-gradient(circle at 1px 1px, rgba(20,184,166,.18) 1.4px, transparent 0),
@@ -50,12 +50,12 @@ h1, h2, h3, h4, .brand-name {
     font-family: 'Baloo 2', 'Segoe UI', sans-serif;
 }
 
-/* biar konsisten kalo ada yg lupa pasang font di tombol */
+
 .btn, .btn-main, button {
     font-family: 'Inter', 'Segoe UI', sans-serif;
 }
 
-/* ============ NAVBAR ============ */
+
 .navbar-custom {
     background: #0d6b5f;
     background-image: linear-gradient(100deg, #0d6b5f 0%, #149c87 55%, #1abc9c 100%);
@@ -115,7 +115,7 @@ h1, h2, h3, h4, .brand-name {
     background: rgba(255,255,255,.14);
 }
 
-/* tombol login di navbar, bikin agak beda dari tombol2 lain */
+
 .navbar .btn-light {
     background: #ffd166 !important;
     color: #5c3d00 !important;
@@ -127,7 +127,7 @@ h1, h2, h3, h4, .brand-name {
     background: #ffc233 !important;
 }
 
-/* ============ BUTTON UTAMA ============ */
+
 .btn-main {
     border: 0;
     color: #fff;
@@ -162,7 +162,7 @@ h1, h2, h3, h4, .brand-name {
     color: #fff;
 }
 
-/* ============ LAYOUT ============ */
+
 .page-wrap {
     max-width: 1320px;
     margin: auto;
@@ -175,9 +175,7 @@ h1, h2, h3, h4, .brand-name {
     padding-bottom: 20px;
 }
 
-/* ============ CARD UMUM ============ */
-/* dulu pakai box-shadow gede doang, sekarang nambahin border bawah tebal
-   biar ada kesan "kartu" yg lebih nyata, ga flat banget */
+
 .game-card,
 .box-card,
 .rank-card,
@@ -198,7 +196,7 @@ h1, h2, h3, h4, .brand-name {
     height: 100%;
 }
 
-/* ============ HERO ============ */
+
 .hero {
     border-radius: 26px;
     padding: 32px;
@@ -211,7 +209,6 @@ h1, h2, h3, h4, .brand-name {
     box-shadow: 0 20px 40px rgba(13, 107, 95, .28);
 }
 
-/* blob2 dekorasi, dibuat manual pake pseudo-element drpd nambah div di html */
 .hero::before {
     content: "";
     position: absolute;
@@ -264,7 +261,7 @@ h1, h2, h3, h4, .brand-name {
     overflow: hidden;
 }
 
-/* avatar maskot - dipertahanin strukturnya, cuma dipoles dikit + animasi goyang */
+
 .avatar-r {
     width: 140px;
     height: 140px;
@@ -327,7 +324,7 @@ h1, h2, h3, h4, .brand-name {
     transform: rotate(-12deg);
 }
 
-/* ============ BADGE / SECTION TITLE ============ */
+
 .badge-soft {
     background: #ffd166;
     color: #5c3d00;
@@ -347,7 +344,6 @@ h1, h2, h3, h4, .brand-name {
     padding-left: 14px;
 }
 
-/* garis aksen kecil di samping judul section, simpel tapi lumayan beda */
 .section-title::before {
     content: "";
     position: absolute;
@@ -359,7 +355,7 @@ h1, h2, h3, h4, .brand-name {
     background: linear-gradient(180deg, #14b8a6, #ffd166);
 }
 
-/* ============ GAME CARD (kategori pilihan) ============ */
+
 .game-card {
     padding: 24px;
     min-height: 132px;
@@ -384,7 +380,7 @@ h1, h2, h3, h4, .brand-name {
     display: block;
 }
 
-/* ============ PRODUK / NOMINAL ============ */
+
 .product-tile,
 .gp-item,
 .nominal-card {
@@ -416,7 +412,7 @@ h1, h2, h3, h4, .brand-name {
     color: var(--purple);
 }
 
-/* ============ RANK LIST ============ */
+
 .rank-row {
     display: flex;
     align-items: center;
@@ -437,7 +433,7 @@ h1, h2, h3, h4, .brand-name {
     font-size: 17px;
 }
 
-/* ============ ABOUT ============ */
+
 .about-box {
     padding: 26px;
 }
@@ -460,7 +456,7 @@ h1, h2, h3, h4, .brand-name {
     font-weight: 500;
 }
 
-/* ============ PAYMENT ============ */
+
 .payment-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -495,7 +491,7 @@ h1, h2, h3, h4, .brand-name {
     color: var(--muted);
 }
 
-/* ============ FORM ============ */
+
 .form-control,
 .form-select {
     background: #fff !important;
@@ -525,7 +521,7 @@ h1, h2, h3, h4, .brand-name {
     top: 90px;
 }
 
-/* ============ GAMEPASS PAGE ============ */
+
 .trending-box {
     padding: 16px 18px;
 }
@@ -670,7 +666,7 @@ h1, h2, h3, h4, .brand-name {
     background: #ecfdf8;
 }
 
-/* ============ LOGIN ============ */
+
 .login-page {
     min-height: 100vh;
     display: flex;
@@ -685,7 +681,7 @@ h1, h2, h3, h4, .brand-name {
     padding: 32px;
 }
 
-/* ============ PROFILE ============ */
+
 .profile-layout {
     display: grid;
     grid-template-columns: 300px 1fr;
@@ -759,7 +755,7 @@ h1, h2, h3, h4, .brand-name {
     color: var(--purple);
 }
 
-/* ============ BANTUAN / FAQ / PROMO / HADIAH ============ */
+
 .help-page {
     min-height: 520px;
 }
@@ -821,7 +817,7 @@ h1, h2, h3, h4, .brand-name {
     margin-top: 8px;
 }
 
-/* ============ MODAL ============ */
+
 .modal-dark {
     background: #fff;
     color: var(--text);
@@ -908,7 +904,7 @@ h1, h2, h3, h4, .brand-name {
     padding-right: 4px;
 }
 
-/* ============ FOOTER ============ */
+
 .footer {
     color: var(--muted);
     text-align: center;
@@ -986,9 +982,8 @@ h1, h2, h3, h4, .brand-name {
     }
 }
 
-/* ============ TAMBAHAN BARU ============ */
 
-/* hero outline button */
+
 .btn-hero-outline {
     border: 2px solid rgba(255,255,255,.7);
     color: #fff;
@@ -1003,7 +998,7 @@ h1, h2, h3, h4, .brand-name {
     border-color: #fff;
 }
 
-/* hero floating stats */
+
 .hero-illust {
     position: relative;
 }
@@ -1043,7 +1038,6 @@ h1, h2, h3, h4, .brand-name {
     font-weight: 500;
 }
 
-/* kategori card layout baru */
 .kategori-card {
     display: flex !important;
     align-items: center;
@@ -1081,7 +1075,7 @@ h1, h2, h3, h4, .brand-name {
     font-weight: 700;
 }
 
-/* game popular card di index */
+
 .game-popular-card {
     border-radius: 18px;
     overflow: hidden;
@@ -1123,7 +1117,7 @@ h1, h2, h3, h4, .brand-name {
     font-weight: 700;
 }
 
-/* rank avatar bulat */
+
 .rank-avatar {
     width: 36px;
     height: 36px;
@@ -1140,7 +1134,7 @@ h1, h2, h3, h4, .brand-name {
 .rank-silver { background: linear-gradient(135deg, #c9d1d9, #9ba8b5); }
 .rank-bronze { background: linear-gradient(135deg, #d99c5e, #b27242); }
 
-/* GAMEPASS ITEM CARD BARU - gambar besar, info di bawah */
+
 .gp-item-card {
     border: 2px solid var(--line);
     background: #fff;
@@ -1212,7 +1206,7 @@ h1, h2, h3, h4, .brand-name {
     color: var(--purple);
 }
 
-/* checkmark kalau item dipilih */
+
 .gp-item-card.selected .gp-card-img-wrap::after {
     content: "✓";
     position: absolute;

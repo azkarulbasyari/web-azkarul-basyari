@@ -1,7 +1,3 @@
-// script.js - RulRox
-// catatan: semua function di sini cuma buat simulasi doang, gaada backend asli
-// kalo ada yg aneh pas testing, biasanya gegara id di html ga ketemu sama yg dicari di sini
-
 function rupiah(angka){
     return 'Rp ' + Number(angka).toLocaleString('id-ID');
 }
