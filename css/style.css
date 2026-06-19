@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap');
 
 :root {
@@ -738,7 +737,6 @@ h1, h2, h3, h4, .brand-name {
     padding-left: 0;
 }
 
-/* ============ TRANSAKSI ============ */
 .transaksi-item {
     border: 1px solid var(--line);
     border-radius: 15px;
@@ -825,7 +823,6 @@ h1, h2, h3, h4, .brand-name {
     border-radius: 16px;
 }
 
-/* ============ FAQ ACCORDION ============ */
 .faq-list .accordion-item {
     background: #fff;
     border: 1px solid var(--line);
@@ -862,7 +859,6 @@ h1, h2, h3, h4, .brand-name {
     background: #fafffd;
 }
 
-/* ============ BREADCRUMB ============ */
 .breadcrumb-mini {
     display: none;
 }
@@ -917,7 +913,7 @@ h1, h2, h3, h4, .brand-name {
     padding: 16px 10px 22px;
 }
 
-/* ============ RESPONSIVE ============ */
+
 @media (max-width: 992px) {
     .hero h1 {
         font-size: 32px;
@@ -982,8 +978,6 @@ h1, h2, h3, h4, .brand-name {
     }
 }
 
-
-
 .btn-hero-outline {
     border: 2px solid rgba(255,255,255,.7);
     color: #fff;
@@ -997,7 +991,6 @@ h1, h2, h3, h4, .brand-name {
     color: #fff;
     border-color: #fff;
 }
-
 
 .hero-illust {
     position: relative;
@@ -1116,7 +1109,6 @@ h1, h2, h3, h4, .brand-name {
     padding: 3px 9px;
     font-weight: 700;
 }
-
 
 .rank-avatar {
     width: 36px;
