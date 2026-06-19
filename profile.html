@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaksi - RulRox</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+        <div class="container-fluid px-4">
+
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <span class="logo-box">R</span>
+                <span class="brand-name">RulRox</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+
+                <form class="mx-lg-auto my-2 my-lg-0" style="width:min(440px,100%)">
+                    <input class="form-control search-top" type="search" placeholder="Cari produk...">
+                </form>
+
+                <ul class="navbar-nav ms-auto gap-lg-2">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="robux.html">Robux</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gamepass.html">GamePass</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bantuan.html">Bantuan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                    <li class="nav-item">
+                        <a class="btn btn-light btn-sm rounded-pill fw-bold" href="profile.html">
+                            Profil
+                        </a>
+                    </li>
+                </ul>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <main class="page-wrap">
+
+        <div class="breadcrumb-box mb-3">
+            <a href="index.html" class="home-pill">🏠 Beranda</a>
+            <span class="crumb-arrow">›</span>
+            <span class="crumb-page">Transaksi</span>
+        </div>
+
+        <div class="profile-layout">
+
+            <aside class="profile-card">
+
+                <div class="d-flex justify-content-between align-items-start">
+                    <div class="avatar-guest">👤</div>
+                    <a href="login.html" class="btn btn-outline-game btn-sm">Edit</a>
+                </div>
+
+                <h2 class="fw-bold mt-3" id="namaUser">Guest</h2>
+
+                <p class="text-info-emphasis" id="emailUser">
+                    Belum Login
+                </p>
+
+                <div class="box-card p-3 mb-3">
+                    <b>Roblox</b><br>
+                    <span id="robloxName">Belum diisi</span>
+                </div>
+
+                <h5 class="fw-bold">Level Member</h5>
+
+                <p class="mb-1">XP 120 / 300</p>
+
+                <div class="progress mb-2" style="height:12px">
+                    <div class="progress-bar bg-info" style="width:45%"></div>
+                </div>
+
+                <p>Point: 1.026</p>
+
+                <a href="robux.html" class="btn btn-main w-100 mb-3">
+                    Top Up +
+                </a>
+
+                <div class="menu-list">
+                    <a href="profile.html" class="menu-active">Transaksi</a>
+                    <a href="notifikasi.html">Notifikasi</a>
+                    <a href="promo.html">Promo</a>
+                    <a href="hadiah.html">Tukar Hadiah</a>
+                    <a href="bantuan.html">Pusat Bantuan</a>
+                    <a href="faq.html">FAQ</a>
+
+                    <button class="logout" id="btnLogout">
+                        Log Out
+                    </button>
+                </div>
+
+            </aside>
+
+            <section class="box-card">
+
+                <div class="d-flex justify-content-between align-items-center mb-3">
+
+                    <h1 class="fw-bold display-6 mb-0">
+                        Transaksi
+                    </h1>
+
+                    <a href="profile.html" class="btn btn-outline-game btn-sm">
+                        Profil
+                    </a>
+
+                </div>
+
+                <input class="form-control mb-3" placeholder="ID Transaksi / Username Roblox">
+
+                <div class="row g-2 mb-3">
+
+                    <div class="col-md-6">
+                        <select class="form-select">
+                            <option>Kategori</option>
+                            <option>Robux</option>
+                            <option>Gamepass</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <input class="form-control" type="date">
+                    </div>
+
+                </div>
+
+                <div class="d-flex gap-2 mb-3 flex-wrap">
+
+                    <button class="btn btn-outline-game btn-sm">
+                        Semua (3)
+                    </button>
+
+                    <button class="btn btn-outline-game btn-sm">
+                        Pending
+                    </button>
+
+                    <button class="btn btn-outline-game btn-sm">
+                        Terkirim
+                    </button>
+
+                    <button class="btn btn-outline-game btn-sm">
+                        Gagal
+                    </button>
+
+                </div>
+
+                <div class="transaksi-item d-flex gap-3 align-items-center">
+
+                    <div class="date-box">
+                        Senin<br>
+                        19-5-2026<br>
+                        23.45
+                    </div>
+
+                    <div>
+                        <span class="badge bg-success">Terkirim</span>
+                        <h3 class="fw-bold mb-0">400 Robux</h3>
+                        <p class="mb-0 text-info-emphasis">
+                            Pesananmu selesai.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="transaksi-item d-flex gap-3 align-items-center">
+
+                    <div class="date-box">
+                        Minggu<br>
+                        30-7-2026<br>
+                        23.45
+                    </div>
+
+                    <div>
+                        <h4 class="fw-bold mb-0">VIP Pass</h4>
+                        <p class="mb-0 text-info-emphasis">
+                            Menunggu proses.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="transaksi-item d-flex gap-3 align-items-center">
+
+                    <div class="date-box">
+                        Kamis<br>
+                        15-10-2026<br>
+                        12.00
+                    </div>
+
+                    <div>
+                        <h4 class="fw-bold mb-0">800 Robux</h4>
+                        <p class="mb-0 text-info-emphasis">
+                            Simulasi riwayat transaksi.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        2026 RulRox - PT Digital Rox Indonesia. All Rights Reserved
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>

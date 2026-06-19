@@ -1,0 +1,1233 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #f3fdf8;
+    --panel: #ffffff;
+    --panel2: #d3f5e8;
+    --line: #a7e8d4;
+    --text: #0d2b24;
+    --muted: #5b7a72;
+    --blue: #14b8a6;      /* nama var lama tetep dipertahanin biar ga rusak yg lain */
+    --purple: #0d9488;
+    --green: #22c55e;
+    --yellow: #f6b93b;
+    --pink: #ff8fa3;
+
+    --radius: 18px;
+    --shadow-soft: 0 10px 26px rgba(13, 148, 136, .14);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    color: var(--text);
+    min-height: 100vh;
+
+    /* background pola titik2 + gradient, biar ga keliatan polos kosong */
+    background-color: #f3fdf8;
+    background-image:
+        radial-gradient(circle at 1px 1px, rgba(20,184,166,.18) 1.4px, transparent 0),
+        linear-gradient(160deg, #e8fdf6 0%, #f3fdf8 40%, #fff8e8 100%);
+    background-size: 26px 26px, 100% 100%;
+    background-attachment: fixed;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h1, h2, h3, h4, .brand-name {
+    font-family: 'Baloo 2', 'Segoe UI', sans-serif;
+}
+
+/* biar konsisten kalo ada yg lupa pasang font di tombol */
+.btn, .btn-main, button {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+/* ============ NAVBAR ============ */
+.navbar-custom {
+    background: #0d6b5f;
+    background-image: linear-gradient(100deg, #0d6b5f 0%, #149c87 55%, #1abc9c 100%);
+    border-bottom: 3px solid #ffd166;
+    box-shadow: 0 6px 20px rgba(13, 107, 95, .25);
+}
+
+.logo-box {
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffd166;
+    font-weight: 800;
+    color: #0d6b5f;
+    margin-right: 8px;
+    transform: rotate(-4deg);
+    box-shadow: 2px 3px 0 rgba(0,0,0,.15);
+}
+
+.brand-name {
+    font-weight: 700;
+    font-size: 23px;
+    color: #fff;
+    letter-spacing: .3px;
+}
+
+.search-top {
+    background: rgba(255,255,255,.95) !important;
+    border: 2px solid transparent !important;
+    color: var(--text) !important;
+    height: 40px;
+    border-radius: 999px !important;
+}
+
+.search-top:focus {
+    border-color: #ffd166 !important;
+    box-shadow: none !important;
+}
+
+.search-top::placeholder {
+    color: #8aa39d;
+}
+
+.nav-link {
+    font-weight: 600;
+    color: #eafff7 !important;
+    border-radius: 10px;
+    padding: 8px 12px !important;
+}
+
+.nav-link.active,
+.nav-link:hover {
+    color: #fff !important;
+    background: rgba(255,255,255,.14);
+}
+
+/* tombol login di navbar, bikin agak beda dari tombol2 lain */
+.navbar .btn-light {
+    background: #ffd166 !important;
+    color: #5c3d00 !important;
+    border: 0;
+    font-weight: 700 !important;
+}
+
+.navbar .btn-light:hover {
+    background: #ffc233 !important;
+}
+
+/* ============ BUTTON UTAMA ============ */
+.btn-main {
+    border: 0;
+    color: #fff;
+    font-weight: 700;
+    background: #0d9488;
+    background-image: linear-gradient(135deg, #0d9488, #2dd4bf);
+    box-shadow: 0 8px 0 -2px rgba(13,148,136,.0), 0 6px 16px rgba(13, 148, 136, .35);
+    border-radius: 12px;
+    position: relative;
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.btn-main:hover {
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(13, 148, 136, .42);
+}
+
+.btn-main:active {
+    transform: translateY(0);
+}
+
+.btn-outline-game {
+    border: 2px solid var(--blue);
+    color: var(--purple);
+    font-weight: 600;
+    border-radius: 12px;
+}
+
+.btn-outline-game:hover {
+    background: var(--blue);
+    color: #fff;
+}
+
+/* ============ LAYOUT ============ */
+.page-wrap {
+    max-width: 1320px;
+    margin: auto;
+    padding: 22px 22px 40px;
+}
+
+.page-compact {
+    max-width: 1260px;
+    padding-top: 16px;
+    padding-bottom: 20px;
+}
+
+/* ============ CARD UMUM ============ */
+/* dulu pakai box-shadow gede doang, sekarang nambahin border bawah tebal
+   biar ada kesan "kartu" yg lebih nyata, ga flat banget */
+.game-card,
+.box-card,
+.rank-card,
+.pay-card,
+.form-panel,
+.order-panel,
+.login-card,
+.profile-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-bottom: 3px solid #cdf0e3;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-soft);
+}
+
+.box-card {
+    padding: 20px;
+    height: 100%;
+}
+
+/* ============ HERO ============ */
+.hero {
+    border-radius: 26px;
+    padding: 32px;
+    background: #149c87;
+    background-image:
+        radial-gradient(circle at 85% 15%, rgba(255,209,102,.35), transparent 45%),
+        linear-gradient(125deg, #0d6b5f 0%, #149c87 50%, #1ec9a3 100%);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(13, 107, 95, .28);
+}
+
+/* blob2 dekorasi, dibuat manual pake pseudo-element drpd nambah div di html */
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    border-radius: 45% 55% 60% 40% / 50% 45% 55% 50%;
+    background: rgba(255, 209, 102, .18);
+    right: -70px;
+    top: -90px;
+    animation: blobFloat 8s ease-in-out infinite;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .12);
+    left: -40px;
+    bottom: -50px;
+}
+
+@keyframes blobFloat {
+    0%, 100% { transform: translate(0, 0) rotate(0deg); }
+    50% { transform: translate(-8px, 10px) rotate(8deg); }
+}
+
+.hero h1 {
+    font-size: 44px;
+    line-height: 1.08;
+    font-weight: 700;
+    color: #fff;
+}
+
+.hero p {
+    font-size: 16px;
+    color: #e3fff5;
+    max-width: 650px;
+}
+
+.hero-illust {
+    min-height: 190px;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, .1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* avatar maskot - dipertahanin strukturnya, cuma dipoles dikit + animasi goyang */
+.avatar-r {
+    width: 140px;
+    height: 140px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: avatarBob 3s ease-in-out infinite;
+}
+
+@keyframes avatarBob {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+}
+
+.avatar-r .head {
+    position: absolute;
+    top: 2px;
+    width: 60px;
+    height: 50px;
+    background: #ffc58d;
+    border-radius: 16px 16px 12px 12px;
+    border: 6px solid #0d4a40;
+    z-index: 2;
+}
+
+.avatar-r .body {
+    position: absolute;
+    bottom: 0;
+    width: 86px;
+    height: 78px;
+    border-radius: 22px;
+    background: linear-gradient(135deg, #ffd166, #ff9f43);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    font-weight: 800;
+    color: #5c3d00;
+    box-shadow: 0 6px 0 rgba(0,0,0,.1);
+}
+
+.avatar-r .arm-l,
+.avatar-r .arm-r {
+    position: absolute;
+    bottom: 12px;
+    width: 28px;
+    height: 64px;
+    background: #ff8fa3;
+    border-radius: 14px;
+    transform: rotate(12deg);
+}
+
+.avatar-r .arm-l {
+    left: 6px;
+}
+
+.avatar-r .arm-r {
+    right: 6px;
+    transform: rotate(-12deg);
+}
+
+/* ============ BADGE / SECTION TITLE ============ */
+.badge-soft {
+    background: #ffd166;
+    color: #5c3d00;
+    font-weight: 700;
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 12px;
+    display: inline-block;
+}
+
+.section-title {
+    font-size: 27px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: var(--text);
+    position: relative;
+    padding-left: 14px;
+}
+
+/* garis aksen kecil di samping judul section, simpel tapi lumayan beda */
+.section-title::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 6px;
+    bottom: 6px;
+    width: 5px;
+    border-radius: 4px;
+    background: linear-gradient(180deg, #14b8a6, #ffd166);
+}
+
+/* ============ GAME CARD (kategori pilihan) ============ */
+.game-card {
+    padding: 24px;
+    min-height: 132px;
+    transition: transform .2s ease, box-shadow .2s ease;
+    cursor: pointer;
+}
+
+.game-card:hover {
+    border-color: var(--blue);
+    transform: translateY(-4px) rotate(-.4deg);
+    box-shadow: 0 14px 28px rgba(13, 148, 136, .2);
+}
+
+.game-card.disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.icon-big {
+    font-size: 34px;
+    margin-bottom: 8px;
+    display: block;
+}
+
+/* ============ PRODUK / NOMINAL ============ */
+.product-tile,
+.gp-item,
+.nominal-card {
+    border: 2px solid var(--line);
+    background: #fff;
+    border-radius: 15px;
+    padding: 18px;
+    cursor: pointer;
+    transition: .18s ease;
+}
+
+.product-tile:hover,
+.gp-item:hover,
+.nominal-card:hover {
+    border-color: var(--blue);
+    transform: translateY(-2px);
+}
+
+.selected {
+    border-color: var(--blue) !important;
+    background: #ecfdf8 !important;
+    box-shadow: 0 0 0 3px rgba(20, 184, 166, .15);
+}
+
+.nominal-card h3 {
+    font-size: 34px;
+    font-weight: 800;
+    margin: 0;
+    color: var(--purple);
+}
+
+/* ============ RANK LIST ============ */
+.rank-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid var(--line);
+    padding: 12px 14px;
+    border-radius: 14px;
+    margin-bottom: 10px;
+    background: #fff;
+}
+
+.rank-row:nth-child(1) .rank-num { color: #ffd166; }
+.rank-row:nth-child(2) .rank-num { color: #b9c0c7; }
+.rank-row:nth-child(3) .rank-num { color: #d99c5e; }
+
+.rank-num {
+    font-weight: 800;
+    font-size: 17px;
+}
+
+/* ============ ABOUT ============ */
+.about-box {
+    padding: 26px;
+}
+
+.about-box h2 {
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.stat-mini {
+    text-align: center;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.stat-mini small {
+    display: block;
+    color: var(--muted);
+    font-weight: 500;
+}
+
+/* ============ PAYMENT ============ */
+.payment-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.pay-card {
+    padding: 14px;
+    text-align: center;
+    font-weight: 700;
+    min-height: 86px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-direction: column;
+    transition: .15s ease;
+}
+
+.pay-card:hover {
+    transform: translateY(-3px);
+}
+
+.pay-card img {
+    width: 100px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.pay-card span {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+/* ============ FORM ============ */
+.form-control,
+.form-select {
+    background: #fff !important;
+    border: 2px solid var(--line) !important;
+    color: var(--text) !important;
+    height: 44px;
+    border-radius: 12px !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--blue) !important;
+    box-shadow: 0 0 0 3px rgba(20, 184, 166, .15) !important;
+}
+
+.form-control::placeholder {
+    color: #94aba4;
+}
+
+.form-panel,
+.order-panel {
+    padding: 24px;
+}
+
+.order-panel {
+    position: sticky;
+    top: 90px;
+}
+
+/* ============ GAMEPASS PAGE ============ */
+.trending-box {
+    padding: 16px 18px;
+}
+
+.trending-box .game-thumb {
+    height: 118px;
+    border-radius: 16px;
+    font-size: 16px;
+    padding: 0;
+    overflow: hidden;
+}
+
+.game-thumb {
+    height: 140px;
+    border-radius: 18px;
+    border: 2px solid var(--line);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 56px;
+    background: linear-gradient(135deg, #14b8a6, #5eead4);
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.game-thumb small {
+    position: absolute;
+    left: 12px;
+    top: 10px;
+    font-size: 11px;
+    background: #ffd166;
+    color: #5c3d00;
+    border-radius: 8px;
+    padding: 4px 9px;
+    font-weight: 800;
+}
+
+.game-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: .82;
+    transition: .25s ease;
+}
+
+.game-thumb span {
+    position: absolute;
+    left: 12px;
+    bottom: 10px;
+    font-size: 17px;
+    font-weight: 800;
+    color: #fff;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, .7);
+}
+
+.game-thumb:hover img,
+.active-game img {
+    transform: scale(1.08);
+    opacity: 1;
+}
+
+.active-game {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(20, 184, 166, .18);
+}
+
+.game-detail {
+    min-height: 0;
+    padding: 18px;
+}
+
+.detail-img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 2px solid var(--line);
+}
+
+#gameDesc {
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--muted);
+}
+
+.gp-item {
+    min-height: 92px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.gp-item img {
+    width: 68px;
+    height: 68px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+}
+
+.selected-img {
+    min-height: 170px;
+    border-radius: 18px;
+    border: 2px solid var(--line);
+    background: linear-gradient(135deg, #14b8a6, #5eead4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 72px;
+}
+
+.order-compact {
+    padding: 20px;
+    position: sticky;
+    top: 84px;
+}
+
+.order-img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 2px solid var(--line);
+}
+
+.qty-btn {
+    width: 32px;
+    height: 32px;
+    border: 2px solid var(--line);
+    background: #fff;
+    color: var(--text);
+    border-radius: 50%;
+    font-weight: 700;
+}
+
+.qty-btn:hover {
+    border-color: var(--blue);
+    background: #ecfdf8;
+}
+
+/* ============ LOGIN ============ */
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 520px;
+    padding: 32px;
+}
+
+/* ============ PROFILE ============ */
+.profile-layout {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 22px;
+}
+
+.profile-card {
+    padding: 22px;
+    height: fit-content;
+}
+
+.avatar-guest {
+    width: 74px;
+    height: 74px;
+    border-radius: 50%;
+    border: 3px solid var(--blue);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    background: #ecfdf8;
+}
+
+.menu-list a,
+.menu-list button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    margin-bottom: 9px;
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--text);
+    border-radius: 12px;
+    padding: 12px 14px;
+    font-weight: 600;
+    transition: .15s ease;
+}
+
+.menu-list a.menu-active {
+    border-color: var(--blue);
+    background: #ecfdf8;
+    color: var(--purple);
+}
+
+.menu-list a:hover {
+    border-color: var(--blue);
+    transform: translateX(3px);
+}
+
+.menu-list .logout {
+    color: #ef4444;
+    background: transparent;
+    border: 0;
+    padding-left: 0;
+}
+
+/* ============ TRANSAKSI ============ */
+.transaksi-item {
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    padding: 16px;
+    margin-bottom: 14px;
+    background: #fff;
+}
+
+.date-box {
+    border-right: 2px solid var(--line);
+    min-width: 110px;
+    text-align: center;
+    font-weight: 800;
+    color: var(--purple);
+}
+
+/* ============ BANTUAN / FAQ / PROMO / HADIAH ============ */
+.help-page {
+    min-height: 520px;
+}
+
+.help-card,
+.step-box,
+.support-box,
+.notif-box,
+.promo-card,
+.reward-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    padding: 18px;
+}
+
+.help-card {
+    height: 100%;
+}
+
+.help-icon {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.step-box p,
+.help-card p {
+    color: var(--muted);
+    margin-bottom: 0;
+}
+
+.support-box {
+    margin-top: 8px;
+}
+
+.notif-box {
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.promo-card h4 {
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.reward-card {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 800;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.reward-card small {
+    font-size: 14px;
+    color: var(--muted);
+    margin-top: 8px;
+}
+
+/* ============ MODAL ============ */
+.modal-dark {
+    background: #fff;
+    color: var(--text);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+}
+
+/* ============ FAQ ACCORDION ============ */
+.faq-list .accordion-item {
+    background: #fff;
+    border: 1px solid var(--line);
+    margin-bottom: 10px;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.faq-list .accordion-button {
+    background: #fff;
+    color: var(--text);
+    font-weight: 700;
+    box-shadow: none;
+    border: none;
+}
+
+.faq-list .accordion-button:focus {
+    box-shadow: none;
+    border: none;
+}
+
+.faq-list .accordion-button::after {
+    filter: hue-rotate(140deg);
+}
+
+.faq-list .accordion-button:not(.collapsed) {
+    background: #ecfdf8;
+    color: var(--purple);
+    box-shadow: none;
+}
+
+.faq-list .accordion-body {
+    color: var(--muted);
+    background: #fafffd;
+}
+
+/* ============ BREADCRUMB ============ */
+.breadcrumb-mini {
+    display: none;
+}
+
+.breadcrumb-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: fit-content;
+    padding: 8px 12px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: #fff;
+}
+
+.home-pill {
+    color: #fff;
+    background: var(--blue);
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.home-pill:hover {
+    transform: translateY(-1px);
+}
+
+.crumb-arrow {
+    color: #9cb5ae;
+    font-size: 20px;
+    line-height: 1;
+}
+
+.crumb-page {
+    color: var(--text);
+    font-weight: 700;
+    font-size: 14px;
+    padding-right: 4px;
+}
+
+/* ============ FOOTER ============ */
+.footer {
+    color: var(--muted);
+    text-align: center;
+    font-size: 13px;
+    padding: 26px;
+}
+
+.footer-normal {
+    position: static;
+    padding: 16px 10px 22px;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 992px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .payment-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .profile-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .order-panel,
+    .order-compact {
+        position: static;
+    }
+
+    .page-wrap {
+        padding: 16px;
+    }
+
+    .hero {
+        padding: 22px;
+    }
+
+    .detail-img {
+        height: 190px;
+    }
+}
+
+@media (max-width: 576px) {
+    .payment-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .brand-name {
+        font-size: 18px;
+    }
+
+    .pay-card img {
+        width: 95px;
+    }
+
+    .breadcrumb-box {
+        border-radius: 14px;
+        gap: 7px;
+        padding: 7px 9px;
+    }
+
+    .home-pill {
+        font-size: 13px;
+        padding: 6px 10px;
+    }
+
+    .crumb-page {
+        font-size: 13px;
+    }
+}
+
+/* ============ TAMBAHAN BARU ============ */
+
+/* hero outline button */
+.btn-hero-outline {
+    border: 2px solid rgba(255,255,255,.7);
+    color: #fff;
+    font-weight: 700;
+    border-radius: 12px;
+    background: transparent;
+    transition: .18s ease;
+}
+.btn-hero-outline:hover {
+    background: rgba(255,255,255,.15);
+    color: #fff;
+    border-color: #fff;
+}
+
+/* hero floating stats */
+.hero-illust {
+    position: relative;
+}
+.hero-stat-float {
+    position: absolute;
+    background: rgba(255,255,255,.18);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,.3);
+    border-radius: 14px;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #fff;
+    font-weight: 700;
+    font-size: 13px;
+}
+.hero-stat-1 {
+    top: 16px;
+    right: 10px;
+}
+.hero-stat-2 {
+    bottom: 16px;
+    left: 10px;
+}
+.hero-stat-icon {
+    font-size: 22px;
+}
+.hero-stat-val {
+    font-size: 15px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+.hero-stat-sub {
+    font-size: 11px;
+    opacity: .75;
+    font-weight: 500;
+}
+
+/* kategori card layout baru */
+.kategori-card {
+    display: flex !important;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 20px !important;
+    min-height: 0 !important;
+}
+.kategori-thumb {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.kategori-robux {
+    background: linear-gradient(135deg, #ffd166, #ff9f43);
+}
+.kategori-gp {
+    background: linear-gradient(135deg, #14b8a6, #5eead4);
+}
+.kategori-item {
+    background: linear-gradient(135deg, #a78bfa, #7c3aed);
+}
+.kategori-emoji {
+    font-size: 26px;
+}
+.kategori-info {
+    flex: 1;
+}
+.kategori-arrow {
+    font-size: 20px;
+    color: var(--blue);
+    font-weight: 700;
+}
+
+/* game popular card di index */
+.game-popular-card {
+    border-radius: 18px;
+    overflow: hidden;
+    border: 2px solid var(--line);
+    background: #fff;
+    display: block;
+    position: relative;
+    box-shadow: var(--shadow-soft);
+    transition: transform .2s ease, box-shadow .2s ease;
+    text-decoration: none;
+}
+.game-popular-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px rgba(13,148,136,.2);
+}
+.game-popular-img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    display: block;
+}
+.game-popular-info {
+    padding: 10px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.game-popular-name {
+    font-weight: 800;
+    font-size: 15px;
+    color: var(--text);
+}
+.game-popular-badge {
+    font-size: 11px;
+    background: #ecfdf8;
+    color: var(--purple);
+    border-radius: 999px;
+    padding: 3px 9px;
+    font-weight: 700;
+}
+
+/* rank avatar bulat */
+.rank-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 15px;
+    color: #fff;
+    flex-shrink: 0;
+}
+.rank-gold   { background: linear-gradient(135deg, #ffd166, #ff9f43); color: #5c3d00; }
+.rank-silver { background: linear-gradient(135deg, #c9d1d9, #9ba8b5); }
+.rank-bronze { background: linear-gradient(135deg, #d99c5e, #b27242); }
+
+/* GAMEPASS ITEM CARD BARU - gambar besar, info di bawah */
+.gp-item-card {
+    border: 2px solid var(--line);
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: .18s ease;
+    position: relative;
+}
+.gp-item-card:hover {
+    border-color: var(--blue);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(13,148,136,.18);
+}
+.gp-item-card.selected {
+    border-color: var(--blue) !important;
+    box-shadow: 0 0 0 3px rgba(20,184,166,.18), 0 8px 20px rgba(13,148,136,.2);
+}
+.gp-card-img-wrap {
+    position: relative;
+    width: 100%;
+    height: 110px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #14b8a6, #5eead4);
+}
+.gp-card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .25s ease;
+}
+.gp-item-card:hover .gp-card-img {
+    transform: scale(1.07);
+}
+.gp-card-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 8px;
+    background: #ffd166;
+    color: #5c3d00;
+}
+.gp-badge-hemat {
+    background: #22c55e;
+    color: #fff;
+}
+.gp-badge-prem {
+    background: #a78bfa;
+    color: #fff;
+}
+.gp-card-body {
+    padding: 10px 12px 12px;
+}
+.gp-card-name {
+    font-weight: 800;
+    font-size: 14px;
+    color: var(--text);
+    margin-bottom: 3px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.gp-card-price {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--purple);
+}
+
+/* checkmark kalau item dipilih */
+.gp-item-card.selected .gp-card-img-wrap::after {
+    content: "✓";
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--blue);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 22px;
+    text-align: center;
+}
